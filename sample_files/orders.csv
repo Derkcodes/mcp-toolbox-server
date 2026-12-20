@@ -1,0 +1,5 @@
+order_id,customer,amount,status
+1001,Acme,250.00,paid
+1002,Birch,,pending
+1003,Cedar,1200.50,paid
+1004,Dune,75.25,refunded
